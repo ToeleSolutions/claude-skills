@@ -1,0 +1,21 @@
+/* 04 · Editorial Coffee */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Jost:wght@400;500&display=swap');
+:root {
+  --color-cream: #F2EBDD;
+  --color-latte: #E6D3B8;
+  --color-espresso: #2B1D14;
+  --color-caramel: #C8883E;
+  --color-brass: #B58A3C;
+  --color-terracotta: #B5654A;
+  --bg: var(--color-cream);
+  --text: var(--color-espresso);
+  --text-muted: rgba(43,29,20,.65);
+  --font-display: 'Playfair Display', 'Bodoni Moda', Georgia, serif;
+  --font-body: 'Jost', 'Inter', system-ui, sans-serif;
+  --overline-tracking: .22em;
+  --headline-leading: .92;
+  --radius-pill: 999px;
+  --shadow-float: 0 40px 50px -20px rgba(43,29,20,.35);
+  --ease-elegant: cubic-bezier(.22,1,.36,1);
+  --duration-slow: 1s;
+}

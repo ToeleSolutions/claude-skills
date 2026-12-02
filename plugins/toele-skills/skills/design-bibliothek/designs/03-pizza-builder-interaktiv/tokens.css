@@ -1,0 +1,22 @@
+/* 03 · Pizza Builder interaktiv */
+@import url('https://fonts.googleapis.com/css2?family=Lilita+One&family=Space+Mono:wght@400;700&family=Inter:wght@400;600&display=swap');
+:root {
+  --color-steel: #A7ADB0;
+  --color-red: #C8102E;
+  --color-red-dark: #9E0C24;
+  --color-paper: #FAFAF7;
+  --color-cardboard: #D9B98A;
+  --color-ink: #1A1A1A;
+  --color-basil: #3E8E41;
+  --bg: var(--color-steel);
+  --surface: var(--color-paper);
+  --text: var(--color-ink);
+  --font-display: 'Lilita One', 'Titan One', cursive;
+  --font-mono: 'Space Mono', 'JetBrains Mono', monospace;
+  --font-body: 'Inter', system-ui, sans-serif;
+  --radius-tile: 12px;
+  --shadow-tile: 0 6px 14px rgba(0,0,0,.25);
+  --shadow-receipt: 0 18px 40px rgba(0,0,0,.30);
+  --receipt-divider: 1px dashed rgba(26,26,26,.35);
+  --ease-bounce: cubic-bezier(.34,1.56,.64,1);
+}

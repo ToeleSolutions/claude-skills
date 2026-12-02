@@ -1,0 +1,21 @@
+/* 01 · Burger Bold Food */
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;700&display=swap');
+:root {
+  --color-cream: #F3E6CC;
+  --color-orange: #F26A1B;
+  --color-orange-dark: #D9560D;
+  --color-red: #C8202F;
+  --color-charcoal: #141414;
+  --color-steel: #8C9196;
+  --color-cheese: #F6B61E;
+  --bg: var(--color-charcoal);
+  --surface: var(--color-cream);
+  --text: #FFFFFF;
+  --text-on-surface: var(--color-charcoal);
+  --font-display: 'Anton', 'Bebas Neue', Impact, sans-serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+  --radius: 6px;
+  --radius-btn: 4px;
+  --shadow-food: 0 30px 40px rgba(0,0,0,.45);
+  --ease: cubic-bezier(.2,.8,.2,1);
+}

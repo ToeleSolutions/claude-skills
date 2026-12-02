@@ -1,0 +1,23 @@
+/* 02 · Energy Drink 3D */
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;600&display=swap');
+:root {
+  --color-black: #050507;
+  --color-violet: #5B3FD0;
+  --color-indigo: #1E1450;
+  --color-lavender: #A08CFF;
+  --color-white: #FFFFFF;
+  --flavor-red: #E5322D;
+  --flavor-green: #2BB673;
+  --flavor-blue: #2F6BFF;
+  --flavor-purple: #C23BD4;
+  --bg: var(--color-black);
+  --text: var(--color-white);
+  --text-muted: rgba(255,255,255,.75);
+  --gradient-hero: radial-gradient(circle at 50% 60%, var(--color-violet) 0%, var(--color-indigo) 55%, var(--color-black) 100%);
+  --glow: 0 0 60px rgba(160,140,255,.45);
+  --font-display: 'Archivo Black', 'Anton', sans-serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+  --radius-pill: 999px;
+  --ease-spring: cubic-bezier(.34,1.56,.64,1);
+}
+.outline-text { color: transparent; -webkit-text-stroke: 2px rgba(255,255,255,.35); }

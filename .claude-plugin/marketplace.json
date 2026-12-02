@@ -1,0 +1,54 @@
+{
+  "name": "toele",
+  "description": "Skills und Rechts-Plugins von Töle Solutions für Claude Code (PC und Cloud).",
+  "owner": {
+    "name": "Töle Solutions"
+  },
+  "plugins": [
+    {
+      "name": "toele-skills",
+      "source": "./plugins/toele-skills",
+      "description": "Persönliche Skill-Sammlung (100 Skills)"
+    },
+    {
+      "name": "agb-recht-pruefer",
+      "source": "./plugins/recht-agb-recht-pruefer"
+    },
+    {
+      "name": "agb-werkstatt",
+      "source": "./plugins/recht-agb-werkstatt"
+    },
+    {
+      "name": "arbeitsrecht",
+      "source": "./plugins/recht-borghei-arbeitsrecht"
+    },
+    {
+      "name": "it-recht",
+      "source": "./plugins/recht-borghei-it-recht"
+    },
+    {
+      "name": "wettbewerbsrecht",
+      "source": "./plugins/recht-borghei-wettbewerbsrecht"
+    },
+    {
+      "name": "datenschutzrecht",
+      "source": "./plugins/recht-datenschutzrecht"
+    },
+    {
+      "name": "ki-halluzinationsreduzierer",
+      "source": "./plugins/recht-ki-halluzinationsreduzierer"
+    },
+    {
+      "name": "softwarerecht-de-eu-us",
+      "source": "./plugins/recht-softwarerecht-de-eu-us"
+    },
+    {
+      "name": "verarbeitungsverzeichnis",
+      "source": "./plugins/recht-verarbeitungsverzeichnis"
+    },
+    {
+      "name": "web-rechtstexte",
+      "source": "./plugins/recht-web-rechtstexte"
+    }
+  ]
+}

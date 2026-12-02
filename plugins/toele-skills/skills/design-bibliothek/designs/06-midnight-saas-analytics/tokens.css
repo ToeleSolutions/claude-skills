@@ -1,0 +1,26 @@
+/* 06 · Midnight SaaS Analytics */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+:root {
+  --bg: #050816;
+  --navy: #0A1A4A;
+  --panel: rgba(15,25,60,.55);
+  --border: rgba(120,150,255,.12);
+  --primary: #3B82F6;
+  --primary-light: #60A5FA;
+  --mint: #34D399;
+  --mint-light: #6EE7B7;
+  --text: #E6ECFF;
+  --text-muted: #8A96B8;
+  --bg-glow:
+    radial-gradient(1200px 600px at 30% 20%, var(--navy), transparent 70%),
+    radial-gradient(800px 500px at 80% 90%, rgba(11,42,111,.35), transparent 70%),
+    var(--bg);
+  --gradient-mint: linear-gradient(180deg, var(--mint-light), var(--mint));
+  --gradient-blue: linear-gradient(180deg, var(--primary-light), var(--primary));
+  --hatch: repeating-linear-gradient(45deg, rgba(255,255,255,.06) 0 4px, transparent 4px 8px);
+  --font-body: 'Inter', 'Geist', system-ui, sans-serif;
+  --radius-panel: 14px;
+  --radius-pill: 999px;
+  --ease-pill: cubic-bezier(.215,.61,.355,1); /* ≈ power3.out */
+}
+body { background: var(--bg-glow); color: var(--text); font-variant-numeric: tabular-nums; }
